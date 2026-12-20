@@ -93,6 +93,7 @@ DSA with java LeetCode solutions
 | [0053-maximum-subarray](https://github.com/tanvi200980/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/tanvi200980/LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/tanvi200980/LeetCode/tree/master/0070-climbing-stairs) |
+| [0131-palindrome-partitioning](https://github.com/tanvi200980/LeetCode/tree/master/0131-palindrome-partitioning) |
 ## Memoization
 |  |
 | ------- |
@@ -198,6 +199,7 @@ DSA with java LeetCode solutions
 | [0005-longest-palindromic-substring](https://github.com/tanvi200980/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/tanvi200980/LeetCode/tree/master/0022-generate-parentheses) |
 | [0076-minimum-window-substring](https://github.com/tanvi200980/LeetCode/tree/master/0076-minimum-window-substring) |
+| [0131-palindrome-partitioning](https://github.com/tanvi200980/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0242-valid-anagram](https://github.com/tanvi200980/LeetCode/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/tanvi200980/LeetCode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/tanvi200980/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
@@ -363,6 +365,7 @@ DSA with java LeetCode solutions
 | [0046-permutations](https://github.com/tanvi200980/LeetCode/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/tanvi200980/LeetCode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/tanvi200980/LeetCode/tree/master/0078-subsets) |
+| [0131-palindrome-partitioning](https://github.com/tanvi200980/LeetCode/tree/master/0131-palindrome-partitioning) |
 ## Stack
 |  |
 | ------- |
