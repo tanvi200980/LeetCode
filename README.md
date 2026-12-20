@@ -54,6 +54,7 @@ DSA with java LeetCode solutions
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/tanvi200980/LeetCode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/tanvi200980/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3477-fruits-into-baskets-ii](https://github.com/tanvi200980/LeetCode/tree/master/3477-fruits-into-baskets-ii) |
+| [3731-find-missing-elements](https://github.com/tanvi200980/LeetCode/tree/master/3731-find-missing-elements) |
 ## Binary Search
 |  |
 | ------- |
@@ -143,6 +144,7 @@ DSA with java LeetCode solutions
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/tanvi200980/LeetCode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/tanvi200980/LeetCode/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/tanvi200980/LeetCode/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3731-find-missing-elements](https://github.com/tanvi200980/LeetCode/tree/master/3731-find-missing-elements) |
 ## Enumeration
 |  |
 | ------- |
@@ -219,6 +221,7 @@ DSA with java LeetCode solutions
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/tanvi200980/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/tanvi200980/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/tanvi200980/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3731-find-missing-elements](https://github.com/tanvi200980/LeetCode/tree/master/3731-find-missing-elements) |
 ## Queue
 |  |
 | ------- |
