@@ -277,6 +277,7 @@ DSA with java LeetCode solutions
 | [0019-remove-nth-node-from-end-of-list](https://github.com/tanvi200980/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/tanvi200980/LeetCode/tree/master/0031-next-permutation) |
 | [0061-rotate-list](https://github.com/tanvi200980/LeetCode/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/tanvi200980/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0141-linked-list-cycle](https://github.com/tanvi200980/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/tanvi200980/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/tanvi200980/LeetCode/tree/master/0148-sort-list) |
@@ -326,6 +327,7 @@ DSA with java LeetCode solutions
 | [0024-swap-nodes-in-pairs](https://github.com/tanvi200980/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0025-reverse-nodes-in-k-group](https://github.com/tanvi200980/LeetCode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0061-rotate-list](https://github.com/tanvi200980/LeetCode/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/tanvi200980/LeetCode/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/tanvi200980/LeetCode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0138-copy-list-with-random-pointer](https://github.com/tanvi200980/LeetCode/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/tanvi200980/LeetCode/tree/master/0141-linked-list-cycle) |
